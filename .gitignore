@@ -1,0 +1,10 @@
+﻿bin/
+obj/
+*.user
+*.suo
+*.log
+*.tmp
+testdata*/
+state.json
+*.pdb
+/QuotaRadar.exe
